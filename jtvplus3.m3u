@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="https://avkb.short.gy/jioepg.xml.gz"
-# Generated: 9/12/2026, 07:05:45
+# Generated: 9/12/2026, 19:34:50
 
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=6752015acf084572a08dfe21796f8b45:ff823ddbe5625c35d3e93f0ed4520115
@@ -8804,4 +8804,16 @@ https://jiotvpllive.cdn.jio.com/bpk-tv/ETV_Life_BTS/WDVLive/index.mpd
 #EXTVLCOPT:http-user-agent=TiviMate/5.1.0
 #EXTHTTP:{"cookie":"","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/ETV_Telangana_BTS/WDVLive/index.mpd
+
+#EXTINF:-1 tvg-id="ev-0.817630048783547" group-title="LIVE SPORTS | STREAMX" group-logo="https://i.postimg.cc/3xnDC1d6/live-sports.png" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030308/1795972173061842_ISL_Mohun_Bagan_SG_vs_Bengaluru_FC_live_landscape_thumb.jpg",Mohun Bagan Super Giant vs Bengaluru FC - 9 Dec 2026 [ENG] - MG Indian Super League 2026-27
+https://sonyeventsglobal.akamaized.net/hls/live/2022320/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796868039~acl=/*~id=46967873519467202702357049106977~hmac=948b888281fb0ab52cdd17ea66a34a9781c3207f8eb4c4303892f0f43e648a90
+
+#EXTINF:-1 tvg-id="ev-0.023594800646166147" group-title="LIVE SPORTS | STREAMX" group-logo="https://i.postimg.cc/3xnDC1d6/live-sports.png" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030308/1795972173061842_ISL_Mohun_Bagan_SG_vs_Bengaluru_FC_live_landscape_thumb.jpg",Mohun Bagan Super Giant vs Bengaluru FC - 9 Dec 2026 [HIN] - MG Indian Super League 2026-27
+https://sonyeventsglobal.akamaized.net/hls/live/2037139/Footlive0912/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796868039~acl=/*~id=46967873519467202702357049106977~hmac=948b888281fb0ab52cdd17ea66a34a9781c3207f8eb4c4303892f0f43e648a90
+
+#EXTINF:-1 tvg-id="ev-0.17520071772137424" group-title="LIVE SPORTS | STREAMX" group-logo="https://i.postimg.cc/3xnDC1d6/live-sports.png" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030308/1795972173061842_ISL_Mohun_Bagan_SG_vs_Bengaluru_FC_live_landscape_thumb.jpg",Mohun Bagan Super Giant vs Bengaluru FC - 9 Dec 2026 [BEN] - MG Indian Super League 2026-27
+https://sonyeventsglobal.akamaized.net/hls/live/2022322/Footlive0912/BEN/std_lrh-800300010.m3u8?hdnea=exp=1796868039~acl=/*~id=46967873519467202702357049106977~hmac=948b888281fb0ab52cdd17ea66a34a9781c3207f8eb4c4303892f0f43e648a90
+
+#EXTINF:-1 tvg-id="ev-0.7519403170742731" group-title="LIVE SPORTS | STREAMX" group-logo="https://i.postimg.cc/3xnDC1d6/live-sports.png" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030327/1796014647537384_UYL26_MD6_Arsenal_vs_Real_Madrid_landscape_thumb.jpg",Arsenal vs Real Madrid - 9 Dec 2026 [ENG] - UEFA Youth League 2026-27
+https://sonyeventsglobal.akamaized.net/hls/live/2022317/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796868039~acl=/*~id=46967873519467202702357049106977~hmac=948b888281fb0ab52cdd17ea66a34a9781c3207f8eb4c4303892f0f43e648a90
 
